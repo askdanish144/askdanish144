@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Danish Ali
 
-🎓 CS Student | 💻 MERN Stack Developer | 🎨 Graphic Designer  
+🎓 CS Student | 💻 Full Stack Developer | 🎨 Graphic Designer  
 🚀 Self-taught and passionate about building real-world, responsive web applications.
 
 ---
@@ -9,16 +9,17 @@
 
 - 👨‍💻 Currently pursuing B.S. in Computer Science  
 - 🌐 Focused on frontend & backend using **React**, **Node.js**, **MongoDB**, and **Express**
-- 🧠 Self-taught in graphic design & full stack development  
+- 🧠 Self-taught in graphic design & full stack development
 - 🎯 Actively freelancing and open for client work or collaborations  
 
 ---
 
 ## ⚒️ Tech Stack & Skills
 
-**Frontend:** HTML, CSS, Bootstrap, JavaScript, React  
-**Backend:** Node.js, Express.js, MongoDB (MERN)  
-**Tools:** Git, GitHub, VSCode, Postman, Compass
+**Frontend:** HTML, CSS, JavaScript, React JS, Tailwind CSS, Bootstrap
+**Backend:** Node.js, Express.js, MongoDB
+**CMS & Website Builders:** WordPress, Elementor
+**Tools:** Git, GitHub, VSCode, Postman, MongoDB Compass
 **Design:** Figma, Adobe Illustrator, Adobe Photoshop, 
 
 ---
