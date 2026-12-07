@@ -27,7 +27,7 @@
 ## 💡 Let's Connect
 
 - 📧 Email: askdanish144@gmail.com
-- 🌍 Website: www.danishali.site
+- 🌍 Website: https://danishali-dev.vercel.app
 - 🔗 GitHub: [askdanish144](https://github.com/askdanish144)
 
 ---
